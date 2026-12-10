@@ -1,0 +1,10 @@
+=== institution-free, tau = ceil(0.8 G), r/G = 0.6 ===
+  G=3 tau=3 r=1.8: realised cooperation over 40 ICs: max 8.04e-07, mean 5.13e-08
+  G=5 tau=4 r=3.0: realised cooperation over 40 ICs: max 1.10e-05, mean 2.37e-06
+  G=7 tau=6 r=4.2: realised cooperation over 40 ICs: max 2.13e-04, mean 7.35e-06
+  G=9 tau=8 r=5.4: realised cooperation over 40 ICs: max 7.91e-05, mean 5.94e-06
+
+=== punishment omega=0, alpha=0, delta=0.3, G=5 (independent replicate of the
+    wellmixed_faces.py end-state count, fresh random initial conditions) ===
+  tau=4: fraction of 100 ICs ending cooperative (realised >0.5): 0.79; collapsed (<0.05): 0.21
+  tau=3: fraction of 100 ICs ending cooperative (realised >0.5): 0.00; collapsed (<0.05): 0.11

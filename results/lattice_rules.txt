@@ -1,0 +1,8 @@
+lattice fermi  alpha=0.0: j=C 0.769+/-0.001  realised 0.768+/-0.009
+lattice fermi  alpha=0.6: j=C 0.316+/-0.001  realised 0.303+/-0.012
+lattice fermi  alpha=0.9: j=C 0.000+/-0.000  realised 0.000+/-0.000
+lattice fermi  alpha=1.0: j=C 0.000+/-0.000  realised 0.000+/-0.000
+lattice santos alpha=0.0: j=C 0.961+/-0.002  realised 0.951+/-0.004
+lattice santos alpha=0.6: j=C 0.606+/-0.004  realised 0.605+/-0.009
+lattice santos alpha=0.9: j=C 0.000+/-0.000  realised 0.000+/-0.000
+lattice santos alpha=1.0: j=C 0.000+/-0.000  realised 0.000+/-0.000

@@ -1,0 +1,12 @@
+=== amplitude: baseline vs compliance vs peak (n=20 each) ===
+  baseline (delta=0)     mean=0.0352 sd=0.0035 95%CI[0.0337,0.0367]
+  compliance (alpha=0)   mean=0.0094 sd=0.0066 95%CI[0.0074,0.0127]
+  peak (alpha=0.75)      mean=0.0815 sd=0.0086 95%CI[0.0778,0.0851]
+
+-- peak vs baseline (is it '~twice the baseline'?) --
+  Welch t=22.34, p=4.98e-18; Cohen's d=7.06
+  amplitude ratio peak/baseline = 2.32  95%CI[2.18,2.46]
+
+-- compliance vs baseline (cycle damped?) --
+  Welch t=-15.41, p=2.10e-15; Cohen's d=-4.87
+  amplitude ratio compliance/baseline = 0.27 95%CI[0.21,0.36]

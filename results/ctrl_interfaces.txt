@@ -1,0 +1,13 @@
+lattice 100x100, left half first strategy, right half second; frequencies after 2000 MCS (mean of 5 runs)
+ACD|ADD delta=0.0 omega=1.0 alpha=0.0: ACD 0.00 ADD 1.00 others 0.00; MCS to 0.25/0.75: 60.0
+ACD|ADD delta=0.3 omega=1.0 alpha=0.0: ACD 0.76 ADD 0.24 others -0.00; MCS to 0.25/0.75: 40.0
+ACD|ADD delta=0.3 omega=1.0 alpha=0.75: ACD 0.00 ADD 1.00 others 0.00; MCS to 0.25/0.75: 70.0
+ACD|ADD delta=0.3 omega=0.0 alpha=0.0: ACD 1.00 ADD 0.00 others 0.00; MCS to 0.25/0.75: 40.0
+ACD|NDD delta=0.0 omega=1.0 alpha=0.0: ACD 0.81 NDD 0.19 others 0.00; MCS to 0.25/0.75: 60.0
+ACD|NDD delta=0.3 omega=1.0 alpha=0.0: ACD 0.99 NDD 0.01 others 0.00; MCS to 0.25/0.75: 40.0
+ACD|NDD delta=0.3 omega=1.0 alpha=0.75: ACD 0.99 NDD 0.01 others 0.00; MCS to 0.25/0.75: 40.0
+ACD|NDD delta=0.3 omega=0.0 alpha=0.0: ACD 0.81 NDD 0.19 others 0.00; MCS to 0.25/0.75: 60.0
+ADD|NDD delta=0.0 omega=1.0 alpha=0.0: ADD 0.00 NDD 1.00 others 0.00; MCS to 0.25/0.75: 30.0
+ADD|NDD delta=0.3 omega=1.0 alpha=0.0: ADD 0.00 NDD 1.00 others 0.00; MCS to 0.25/0.75: 30.0
+ADD|NDD delta=0.3 omega=1.0 alpha=0.75: ADD 0.00 NDD 1.00 others 0.00; MCS to 0.25/0.75: 40.0
+ADD|NDD delta=0.3 omega=0.0 alpha=0.0: ADD 0.00 NDD 1.00 others 0.00; MCS to 0.25/0.75: 30.0

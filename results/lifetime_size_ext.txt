@@ -1,0 +1,19 @@
+=== loss of cooperation vs lattice size (16 runs, up to 20000 MCS) ===
+ alpha=0.8250 L=100: lost by 8e3 1.00  by 2e+04 1.00  median 114
+ alpha=0.8250 L=141: lost by 8e3 0.75  by 2e+04 0.88  median 144
+ alpha=0.8250 L=200: lost by 8e3 0.50  by 2e+04 0.50  median >=20000
+ alpha=0.8250 L=283: lost by 8e3 0.12  by 2e+04 0.12  median >=20000
+ alpha=0.8500 L=100: lost by 8e3 1.00  by 2e+04 1.00  median 88
+ alpha=0.8500 L=141: lost by 8e3 1.00  by 2e+04 1.00  median 105
+ alpha=0.8500 L=200: lost by 8e3 1.00  by 2e+04 1.00  median 106
+ alpha=0.8500 L=283: lost by 8e3 1.00  by 2e+04 1.00  median 136
+ alpha=0.8750 L=100: lost by 8e3 1.00  by 2e+04 1.00  median 88
+ alpha=0.8750 L=141: lost by 8e3 1.00  by 2e+04 1.00  median 93
+ alpha=0.8750 L=200: lost by 8e3 1.00  by 2e+04 1.00  median 100
+ alpha=0.8750 L=283: lost by 8e3 1.00  by 2e+04 1.00  median 108
+ alpha=0.9000 L=100: lost by 8e3 1.00  by 2e+04 1.00  median 92
+ alpha=0.9000 L=141: lost by 8e3 1.00  by 2e+04 1.00  median 122
+ alpha=0.9000 L=200: lost by 8e3 1.00  by 2e+04 1.00  median 307
+ alpha=0.9000 L=283: lost by 8e3 1.00  by 2e+04 1.00  median 437
+
+L=100 identical to lattice_checks.npz: []

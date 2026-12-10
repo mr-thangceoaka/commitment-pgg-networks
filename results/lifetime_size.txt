@@ -1,0 +1,23 @@
+=== loss of cooperation vs lattice size (32 runs, up to 40000 MCS) ===
+ alpha=0.7750 L= 50: lost by 8e3 1.00  by 4e+04 1.00  median 454
+ alpha=0.7750 L= 71: lost by 8e3 0.47  by 4e+04 1.00  median 10242
+ alpha=0.7750 L=100: lost by 8e3 0.06  by 4e+04 0.06  median >=40000
+ alpha=0.7750 L=141: lost by 8e3 0.00  by 4e+04 0.00  median >=40000
+ alpha=0.7750 L=200: lost by 8e3 0.00  by 4e+04 0.00  median >=40000
+ alpha=0.7875 L= 50: lost by 8e3 1.00  by 4e+04 1.00  median 350
+ alpha=0.7875 L= 71: lost by 8e3 0.97  by 4e+04 1.00  median 1712
+ alpha=0.7875 L=100: lost by 8e3 0.16  by 4e+04 0.59  median 30920
+ alpha=0.7875 L=141: lost by 8e3 0.00  by 4e+04 0.00  median >=40000
+ alpha=0.7875 L=200: lost by 8e3 0.00  by 4e+04 0.00  median >=40000
+ alpha=0.8000 L= 50: lost by 8e3 1.00  by 4e+04 1.00  median 144
+ alpha=0.8000 L= 71: lost by 8e3 1.00  by 4e+04 1.00  median 680
+ alpha=0.8000 L=100: lost by 8e3 0.56  by 4e+04 1.00  median 6568
+ alpha=0.8000 L=141: lost by 8e3 0.00  by 4e+04 0.03  median >=40000
+ alpha=0.8000 L=200: lost by 8e3 0.00  by 4e+04 0.00  median >=40000
+ alpha=0.8125 L= 50: lost by 8e3 1.00  by 4e+04 1.00  median 106
+ alpha=0.8125 L= 71: lost by 8e3 1.00  by 4e+04 1.00  median 265
+ alpha=0.8125 L=100: lost by 8e3 0.94  by 4e+04 1.00  median 459
+ alpha=0.8125 L=141: lost by 8e3 0.34  by 4e+04 0.69  median 22766
+ alpha=0.8125 L=200: lost by 8e3 0.03  by 4e+04 0.03  median >=40000
+
+L=100 identical to lattice_checks.npz: [True, True, True, True]

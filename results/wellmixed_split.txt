@@ -1,0 +1,128 @@
+=== part 1: cooperation, delta=0.3, eps=0.3, beta=10.0 (rows omega, cols alpha) ===
+omega   0.00  0.05  0.10  0.15  0.20  0.25  0.30  0.35  0.40  0.45  0.50  0.55  0.60  0.65  0.70  0.75  0.80  0.85  0.90  0.95  1.00
+ 0.0   0.872 0.873 0.873 0.869 0.867 0.867 0.867 0.867 0.868 0.868 0.868 0.868 0.869 0.858 0.260 0.066 0.042 0.036 0.032 0.007 0.005
+ 0.2   0.875 0.874 0.878 0.874 0.868 0.868 0.868 0.868 0.868 0.869 0.869 0.869 0.819 0.213 0.068 0.045 0.037 0.034 0.032 0.006 0.005
+ 0.4   0.883 0.883 0.884 0.884 0.884 0.884 0.883 0.869 0.869 0.869 0.855 0.402 0.106 0.057 0.043 0.038 0.035 0.033 0.031 0.006 0.005
+ 0.6   0.885 0.885 0.885 0.885 0.886 0.886 0.886 0.886 0.636 0.187 0.083 0.055 0.045 0.040 0.037 0.035 0.033 0.032 0.028 0.006 0.005
+ 0.8   0.886 0.886 0.886 0.886 0.886 0.886 0.885 0.884 0.048 0.043 0.040 0.037 0.036 0.035 0.034 0.033 0.032 0.031 0.017 0.006 0.005
+ 1.0   0.884 0.884 0.884 0.884 0.884 0.884 0.884 0.884 0.035 0.035 0.034 0.034 0.033 0.033 0.033 0.032 0.032 0.030 0.007 0.006 0.005
+  omega=0.0: C(alpha=0)=0.872, max 0.873 at alpha=0.10, largest alpha with C>0.5: 0.65
+  omega=0.2: C(alpha=0)=0.875, max 0.878 at alpha=0.10, largest alpha with C>0.5: 0.6
+  omega=0.4: C(alpha=0)=0.883, max 0.884 at alpha=0.20, largest alpha with C>0.5: 0.5
+  omega=0.6: C(alpha=0)=0.885, max 0.886 at alpha=0.30, largest alpha with C>0.5: 0.4
+  omega=0.8: C(alpha=0)=0.886, max 0.886 at alpha=0.15, largest alpha with C>0.5: 0.35
+  omega=1.0: C(alpha=0)=0.884, max 0.884 at alpha=0.35, largest alpha with C>0.5: 0.35
+  omega=0.0 alpha=0.00: ACD 0.87, NDD 0.07, NCD 0.06
+  omega=0.0 alpha=0.20: ACD 0.86, NDD 0.09, NCD 0.04
+  omega=0.0 alpha=0.40: ACD 0.86, NDD 0.09, NCD 0.04
+  omega=0.0 alpha=0.60: ACD 0.87, NDD 0.10, NCD 0.03
+  omega=0.0 alpha=0.75: NDD 0.78, NCD 0.10, ACD 0.06
+  omega=0.0 alpha=1.00: ADD 0.88, NDD 0.08, NCD 0.02
+  omega=0.2 alpha=0.00: ACD 0.87, NDD 0.07, NCD 0.06
+  omega=0.2 alpha=0.20: ACD 0.86, NDD 0.09, NCD 0.04
+  omega=0.2 alpha=0.40: ACD 0.86, NDD 0.09, NCD 0.03
+  omega=0.2 alpha=0.60: ACD 0.82, NDD 0.14, NCD 0.04
+  omega=0.2 alpha=0.75: NDD 0.79, NCD 0.10, ADD 0.05
+  omega=0.2 alpha=1.00: ADD 0.88, NDD 0.08, NCD 0.02
+  omega=0.4 alpha=0.00: ACD 0.88, NDD 0.08, NCD 0.04
+  omega=0.4 alpha=0.20: ACD 0.88, NDD 0.08, NCD 0.04
+  omega=0.4 alpha=0.40: ACD 0.87, NDD 0.10, NCD 0.03
+  omega=0.4 alpha=0.60: NDD 0.75, ACD 0.10, NCD 0.09
+  omega=0.4 alpha=0.75: NDD 0.80, NCD 0.10, ADD 0.05
+  omega=0.4 alpha=1.00: ADD 0.88, NDD 0.08, NCD 0.02
+  omega=0.6 alpha=0.00: ACD 0.88, NDD 0.08, NCD 0.04
+  omega=0.6 alpha=0.20: ACD 0.88, NDD 0.08, NCD 0.03
+  omega=0.6 alpha=0.40: ACD 0.63, NDD 0.30, NCD 0.05
+  omega=0.6 alpha=0.60: NDD 0.80, NCD 0.10, ADD 0.04
+  omega=0.6 alpha=0.75: NDD 0.79, NCD 0.10, ADD 0.06
+  omega=0.6 alpha=1.00: ADD 0.88, NDD 0.08, NCD 0.02
+  omega=0.8 alpha=0.00: ACD 0.88, NDD 0.08, NCD 0.03
+  omega=0.8 alpha=0.20: ACD 0.88, NDD 0.09, NCD 0.02
+  omega=0.8 alpha=0.40: NDD 0.80, NCD 0.10, ACD 0.04
+  omega=0.8 alpha=0.60: NDD 0.80, NCD 0.10, ADD 0.05
+  omega=0.8 alpha=0.75: NDD 0.79, NCD 0.09, ADD 0.06
+  omega=0.8 alpha=1.00: ADD 0.88, NDD 0.08, NCD 0.02
+  omega=1.0 alpha=0.00: ACD 0.88, NDD 0.10, NCD 0.02
+  omega=1.0 alpha=0.20: ACD 0.88, NDD 0.10, NCD 0.02
+  omega=1.0 alpha=0.40: NDD 0.81, NCD 0.10, ADD 0.04
+  omega=1.0 alpha=0.60: NDD 0.80, NCD 0.10, ADD 0.05
+  omega=1.0 alpha=0.75: NDD 0.78, NCD 0.09, ADD 0.07
+  omega=1.0 alpha=1.00: ADD 0.88, NDD 0.08, NCD 0.02
+  no institution: C=0.031
+=== part 2: participation share at larger budget or cost, beta=10.0 ===
+  eps=0.3 delta=0.3 punish: C(alpha=0)=0.872, max 0.873 at alpha=0.10, gain +0.001
+  eps=0.3 delta=0.3 reward: C(alpha=0)=0.884, max 0.884 at alpha=0.35, gain +0.001
+  eps=0.3 delta=0.6 punish: C(alpha=0)=0.874, max 0.877 at alpha=0.30, gain +0.003
+  eps=0.3 delta=0.6 reward: C(alpha=0)=0.889, max 0.915 at alpha=0.65, gain +0.026
+  eps=0.3 delta=1.0 punish: C(alpha=0)=0.874, max 1.000 at alpha=0.85, gain +0.126
+  eps=0.3 delta=1.0 reward: C(alpha=0)=1.000, max 1.000 at alpha=0.00, gain +0.000
+  eps=1.0 delta=0.3 punish: C(alpha=0)=0.000, max 0.007 at alpha=0.65, gain +0.007
+  eps=1.0 delta=0.3 reward: C(alpha=0)=0.007, max 0.007 at alpha=0.00, gain +0.000
+  eps=1.0 delta=0.6 punish: C(alpha=0)=0.000, max 0.692 at alpha=0.80, gain +0.692
+  eps=1.0 delta=0.6 reward: C(alpha=0)=0.875, max 0.875 at alpha=0.60, gain +0.000
+  eps=1.0 delta=1.0 punish: C(alpha=0)=0.000, max 0.875 at alpha=0.65, gain +0.875
+  eps=1.0 delta=1.0 reward: C(alpha=0)=0.882, max 0.887 at alpha=0.80, gain +0.005
+=== part 1: cooperation, delta=0.3, eps=0.3, beta=1.0 (rows omega, cols alpha) ===
+omega   0.00  0.05  0.10  0.15  0.20  0.25  0.30  0.35  0.40  0.45  0.50  0.55  0.60  0.65  0.70  0.75  0.80  0.85  0.90  0.95  1.00
+ 0.0   0.796 0.797 0.795 0.792 0.790 0.789 0.789 0.789 0.789 0.786 0.771 0.710 0.557 0.360 0.217 0.136 0.091 0.062 0.040 0.025 0.017
+ 0.2   0.800 0.798 0.796 0.794 0.792 0.791 0.790 0.789 0.782 0.753 0.665 0.503 0.333 0.214 0.144 0.102 0.074 0.053 0.036 0.024 0.017
+ 0.4   0.808 0.809 0.808 0.808 0.806 0.802 0.794 0.766 0.689 0.547 0.388 0.263 0.183 0.133 0.101 0.079 0.061 0.045 0.032 0.022 0.017
+ 0.6   0.815 0.815 0.815 0.815 0.815 0.813 0.796 0.627 0.363 0.243 0.179 0.138 0.111 0.091 0.076 0.063 0.050 0.039 0.029 0.021 0.017
+ 0.8   0.819 0.819 0.819 0.819 0.819 0.818 0.795 0.502 0.169 0.114 0.097 0.085 0.075 0.067 0.058 0.050 0.041 0.033 0.026 0.020 0.017
+ 1.0   0.823 0.823 0.823 0.823 0.823 0.822 0.795 0.454 0.116 0.071 0.064 0.060 0.056 0.051 0.046 0.040 0.034 0.028 0.023 0.019 0.017
+  omega=0.0: C(alpha=0)=0.796, max 0.797 at alpha=0.05, largest alpha with C>0.5: 0.6
+  omega=0.2: C(alpha=0)=0.800, max 0.800 at alpha=0.00, largest alpha with C>0.5: 0.55
+  omega=0.4: C(alpha=0)=0.808, max 0.809 at alpha=0.05, largest alpha with C>0.5: 0.45
+  omega=0.6: C(alpha=0)=0.815, max 0.815 at alpha=0.10, largest alpha with C>0.5: 0.35
+  omega=0.8: C(alpha=0)=0.819, max 0.819 at alpha=0.15, largest alpha with C>0.5: 0.35
+  omega=1.0: C(alpha=0)=0.823, max 0.823 at alpha=0.15, largest alpha with C>0.5: 0.3
+  omega=0.0 alpha=0.00: ACD 0.79, NDD 0.12, NCD 0.08
+  omega=0.0 alpha=0.20: ACD 0.78, NDD 0.14, NCD 0.06
+  omega=0.0 alpha=0.40: ACD 0.78, NDD 0.15, NCD 0.05
+  omega=0.0 alpha=0.60: ACD 0.55, NDD 0.32, NCD 0.08
+  omega=0.0 alpha=0.75: NDD 0.58, ADD 0.14, ACD 0.13
+  omega=0.0 alpha=1.00: ADD 0.74, NDD 0.16, NCD 0.05
+  omega=0.2 alpha=0.00: ACD 0.79, NDD 0.13, NCD 0.07
+  omega=0.2 alpha=0.20: ACD 0.78, NDD 0.15, NCD 0.05
+  omega=0.2 alpha=0.40: ACD 0.77, NDD 0.16, NCD 0.05
+  omega=0.2 alpha=0.60: NDD 0.48, ACD 0.33, NCD 0.11
+  omega=0.2 alpha=0.75: NDD 0.59, ADD 0.16, NCD 0.12
+  omega=0.2 alpha=1.00: ADD 0.74, NDD 0.16, NCD 0.05
+  omega=0.4 alpha=0.00: ACD 0.80, NDD 0.13, NCD 0.06
+  omega=0.4 alpha=0.20: ACD 0.80, NDD 0.14, NCD 0.05
+  omega=0.4 alpha=0.40: ACD 0.68, NDD 0.23, NCD 0.06
+  omega=0.4 alpha=0.60: NDD 0.58, ACD 0.18, NCD 0.12
+  omega=0.4 alpha=0.75: NDD 0.58, ADD 0.20, NCD 0.12
+  omega=0.4 alpha=1.00: ADD 0.74, NDD 0.16, NCD 0.05
+  omega=0.6 alpha=0.00: ACD 0.80, NDD 0.13, NCD 0.05
+  omega=0.6 alpha=0.20: ACD 0.80, NDD 0.14, NCD 0.05
+  omega=0.6 alpha=0.40: NDD 0.46, ACD 0.35, NCD 0.11
+  omega=0.6 alpha=0.60: NDD 0.61, NCD 0.13, ADD 0.13
+  omega=0.6 alpha=0.75: NDD 0.55, ADD 0.24, NCD 0.11
+  omega=0.6 alpha=1.00: ADD 0.74, NDD 0.16, NCD 0.05
+  omega=0.8 alpha=0.00: ACD 0.81, NDD 0.14, NCD 0.04
+  omega=0.8 alpha=0.20: ACD 0.81, NDD 0.14, NCD 0.04
+  omega=0.8 alpha=0.40: NDD 0.60, ACD 0.16, NCD 0.14
+  omega=0.8 alpha=0.60: NDD 0.62, ADD 0.16, NCD 0.13
+  omega=0.8 alpha=0.75: NDD 0.51, ADD 0.30, NCD 0.11
+  omega=0.8 alpha=1.00: ADD 0.74, NDD 0.16, NCD 0.05
+  omega=1.0 alpha=0.00: ACD 0.81, NDD 0.14, NCD 0.04
+  omega=1.0 alpha=0.20: ACD 0.81, NDD 0.14, NCD 0.04
+  omega=1.0 alpha=0.40: NDD 0.62, NCD 0.14, ACD 0.10
+  omega=1.0 alpha=0.60: NDD 0.59, ADD 0.21, NCD 0.12
+  omega=1.0 alpha=0.75: NDD 0.46, ADD 0.38, NCD 0.10
+  omega=1.0 alpha=1.00: ADD 0.74, NDD 0.16, NCD 0.05
+  no institution: C=0.047
+=== part 2: participation share at larger budget or cost, beta=1.0 ===
+  eps=0.3 delta=0.3 punish: C(alpha=0)=0.796, max 0.797 at alpha=0.05, gain +0.000
+  eps=0.3 delta=0.3 reward: C(alpha=0)=0.823, max 0.823 at alpha=0.15, gain +0.000
+  eps=0.3 delta=0.6 punish: C(alpha=0)=0.797, max 0.805 at alpha=0.25, gain +0.008
+  eps=0.3 delta=0.6 reward: C(alpha=0)=0.842, max 0.871 at alpha=0.60, gain +0.029
+  eps=0.3 delta=1.0 punish: C(alpha=0)=0.798, max 0.826 at alpha=0.60, gain +0.028
+  eps=0.3 delta=1.0 reward: C(alpha=0)=1.000, max 1.000 at alpha=0.75, gain +0.000
+  eps=1.0 delta=0.3 punish: C(alpha=0)=0.007, max 0.009 at alpha=0.60, gain +0.001
+  eps=1.0 delta=0.3 reward: C(alpha=0)=0.010, max 0.010 at alpha=0.00, gain +0.000
+  eps=1.0 delta=0.6 punish: C(alpha=0)=0.007, max 0.385 at alpha=0.80, gain +0.378
+  eps=1.0 delta=0.6 reward: C(alpha=0)=0.798, max 0.801 at alpha=0.60, gain +0.003
+  eps=1.0 delta=1.0 punish: C(alpha=0)=0.007, max 0.801 at alpha=0.65, gain +0.793
+  eps=1.0 delta=1.0 reward: C(alpha=0)=0.816, max 0.829 at alpha=0.75, gain +0.013

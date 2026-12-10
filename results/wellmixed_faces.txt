@@ -1,0 +1,240 @@
+=== tau=4: institution-free ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.0, omega=1.0, delta=0.0
+  faces scanned: 247; relative-interior rest points found: 40
+  rest points with a complex within-face eigenvalue pair: 5
+    face {NDD,ADC,ACD}: complex eigs [-0.0121+0.2737j -0.0121-0.2737j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0208+0.1619j -0.0208-0.1619j]
+    face {NDC,ADC,ACD}: complex eigs [-0.1326+0.2763j -0.1326-0.2763j]
+    face {NCD,ADC,ACD}: complex eigs [0.0513+0.3199j 0.0513-0.3199j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0692+0.318j -0.0692-0.318j]
+  corner invasion graph: 17 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 2.3e-294, max 2.1e-286; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): NDD+NCD+ADD x81; NDD+ADD x17; NDD+ADD+NCD x2
+=== tau=4: reward omega=1 alpha=0.0 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.0, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 90
+  rest points with a complex within-face eigenvalue pair: 4
+    face {NDC,NCD,ADD}: complex eigs [-0.0208+0.1619j -0.0208-0.1619j]
+    face {NDC,NCD,ACC}: complex eigs [0.0117+0.1107j 0.0117-0.1107j]
+    face {NDC,ADD,ACC}: complex eigs [-0.1793+0.1273j -0.1793-0.1273j]
+    face {NDC,NCD,ADD,ACC}: complex eigs [-0.0049+0.1734j -0.0049-0.1734j]
+  corner invasion graph: 14 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 8.3e-25, max 2.3e-15; ICs ending with realised cooperation >0.5: 0.99
+  end states (strategies >5%): ACD+ADD+NDD x99; NCD+NDD+ACD x1
+=== tau=4: reward omega=1 alpha=0.4 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.4, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 92
+  rest points with a complex within-face eigenvalue pair: 8
+    face {NDD,ADD,ACD}: complex eigs [-0.1528+0.0134j -0.1528-0.0134j]
+    face {NDD,ADC,ACD}: complex eigs [-0.0797+0.1949j -0.0797-0.1949j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0236+0.1636j -0.0236-0.1636j]
+    face {NDC,NCD,ACC}: complex eigs [0.0117+0.1107j 0.0117-0.1107j]
+    face {NDC,ADD,ACD}: complex eigs [-0.1544+0.023j -0.1544-0.023j]
+    face {NDC,ADC,ACD}: complex eigs [-0.1211+0.1924j -0.1211-0.1924j]
+    face {NDC,NCD,ADD,ACC}: complex eigs [-0.0172+0.1717j -0.0172-0.1717j]
+    face {NDC,NCD,ADC,ACD}: complex eigs [-0.0643+0.2179j -0.0643-0.2179j]
+  corner invasion graph: 14 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 4.1e-25, max 4.4e-15; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD+ACD+NDD x100
+=== tau=4: reward omega=1 alpha=0.75 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.75, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 45
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [-0.0011+0.2883j -0.0011-0.2883j]
+    face {NDC,NCD,ADD}: complex eigs [-0.026+0.1212j -0.026-0.1212j]
+    face {NDC,NCD,ACC}: complex eigs [0.0117+0.1107j 0.0117-0.1107j]
+    face {NDC,ADC,ACD}: complex eigs [-0.0977+0.286j -0.0977-0.286j]
+    face {NCD,ADC,ACD}: complex eigs [0.0576+0.2479j 0.0576-0.2479j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0196+0.258j -0.0196-0.258j]
+  corner invasion graph: 18 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 1.2e-286, max 6.4e-263; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): NDD+ADD x100
+=== tau=4: reward omega=1 alpha=0.8 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.8, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 45
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [0.0068+0.295j 0.0068-0.295j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0263+0.1096j -0.0263-0.1096j]
+    face {NDC,NCD,ACC}: complex eigs [0.0117+0.1107j 0.0117-0.1107j]
+    face {NDC,ADC,ACD}: complex eigs [-0.0955+0.2935j -0.0955-0.2935j]
+    face {NCD,ADC,ACD}: complex eigs [0.0669+0.2677j 0.0669-0.2677j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0216+0.2748j -0.0216-0.2748j]
+  corner invasion graph: 17 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 2.6e-258, max 3.1e-25; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): NDD+ADD x99; NDD+NCD+ADD x1
+=== tau=4: reward omega=1 alpha=0.9 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.9, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 45
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [0.0205+0.3053j 0.0205-0.3053j]
+    face {NDC,NCD,ADD}: complex eigs [-0.027+0.077j -0.027-0.077j]
+    face {NDC,NCD,ACC}: complex eigs [0.0117+0.1107j 0.0117-0.1107j]
+    face {NDC,ADC,ACD}: complex eigs [-0.0917+0.3052j -0.0917-0.3052j]
+    face {NCD,ADC,ACD}: complex eigs [0.0827+0.293j 0.0827-0.293j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0239+0.2948j -0.0239-0.2948j]
+  corner invasion graph: 17 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 2.7e-147, max 1.0e-51; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD+NDD x98; NCD+NDD x1; NDD+NCD x1
+=== tau=4: reward omega=1 alpha=1.0 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=1.0, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 44
+  rest points with a complex within-face eigenvalue pair: 5
+    face {NDD,ADC,ACD}: complex eigs [0.032+0.3128j 0.032-0.3128j]
+    face {NDC,NCD,ACC}: complex eigs [0.0117+0.1107j 0.0117-0.1107j]
+    face {NDC,ADC,ACD}: complex eigs [-0.0885+0.3134j -0.0885-0.3134j]
+    face {NCD,ADC,ACD}: complex eigs [0.0954+0.3082j 0.0954-0.3082j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0251+0.3045j -0.0251-0.3045j]
+  corner invasion graph: 18 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 7.1e-279, max 4.1e-25; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD x100
+=== tau=4: punishment omega=0 alpha=0.0 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.0, omega=0.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 88
+  rest points with a complex within-face eigenvalue pair: 0
+  corner invasion graph: 14 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 3.6e-158, max 2.0e-04; ICs ending with realised cooperation >0.5: 0.84
+  end states (strategies >5%): ACD+NDD x84; NDD+NCD x9; NCD+NDD+ADD x3; NCD+NDD x2; NDD+NCD+ADD x2
+=== tau=4: punishment omega=0 alpha=0.6 ===
+  params: G=5, r=3.0, tau=4, eps=0.3, alpha=0.6, omega=0.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 83
+  rest points with a complex within-face eigenvalue pair: 4
+    face {NDC,NCD,ADD}: complex eigs [-0.0222+0.1685j -0.0222-0.1685j]
+    face {NCD,ADC,ACD}: complex eigs [0.0638+0.2493j 0.0638-0.2493j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0008+0.2429j -0.0008-0.2429j]
+    face {NDC,NCD,ADC,ACD}: complex eigs [-0.0639+0.1988j -0.0639-0.1988j]
+  corner invasion graph: 13 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 2.0e-292, max 1.9e-16; ICs ending with realised cooperation >0.5: 0.20
+  end states (strategies >5%): NDD+ADD x51; NDD+NCD+ADD x22; ACD+NDD x20; NDD+ADD+NCD x5; NCD x1; NDD+NCD x1
+=== tau=3: institution-free ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.0, omega=1.0, delta=0.0
+  faces scanned: 247; relative-interior rest points found: 36
+  rest points with a complex within-face eigenvalue pair: 5
+    face {NDD,ADC,ACD}: complex eigs [-0.0537+0.1177j -0.0537-0.1177j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0402+0.2534j -0.0402-0.2534j]
+    face {NDC,NCD,ACD}: complex eigs [-0.1829+0.1825j -0.1829-0.1825j]
+    face {NCD,ADC,ACD}: complex eigs [0.0794+0.234j 0.0794-0.234j]
+    face {NCC,ADC,ACD}: complex eigs [-0.0633+0.2488j -0.0633-0.2488j]
+  corner invasion graph: 17 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 1.6e-294, max 2.2e-09; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): NDD+NCD x83; NDD x17
+=== tau=3: reward omega=1 alpha=0.0 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.0, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 79
+  rest points with a complex within-face eigenvalue pair: 3
+    face {NDC,NCD,ADD}: complex eigs [-0.0402+0.2534j -0.0402-0.2534j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    face {NDC,NCD,ADD,ACC}: complex eigs [-0.0105+0.2626j -0.0105-0.2626j]
+  corner invasion graph: 14 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 1.6e-37, max 7.2e-35; ICs ending with realised cooperation >0.5: 1.00
+  end states (strategies >5%): ACD+NDD x100
+=== tau=3: reward omega=1 alpha=0.4 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.4, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 93
+  rest points with a complex within-face eigenvalue pair: 7
+    face {NDD,ADC,ACD}: complex eigs [-0.1137+0.1157j -0.1137-0.1157j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0246+0.2514j -0.0246-0.2514j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    face {NDC,NCD,ADD,ACD}: complex eigs [-0.0889+0.1323j -0.0889-0.1323j]
+    face {NDC,NCD,ADD,ACC}: complex eigs [-0.0094+0.2607j -0.0094-0.2607j]
+    face {NDC,NCD,ADC,ACD}: complex eigs [-0.0866+0.2345j -0.0866-0.2345j]
+    face {NDC,NCD,ADC,ACC}: complex eigs [0.0474+0.2392j 0.0474-0.2392j]
+  corner invasion graph: 14 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 1.2e-32, max 3.3e-16; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ACD+ADD+NDD x100
+=== tau=3: reward omega=1 alpha=0.75 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.75, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 42
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [-0.0141+0.2197j -0.0141-0.2197j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0109+0.2216j -0.0109-0.2216j]
+    face {NDC,NCD,ADC}: complex eigs [0.1223+0.1547j 0.1223-0.1547j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    face {NDC,ADC,ACD}: complex eigs [-0.1242+0.1491j -0.1242-0.1491j]
+    face {NDC,NCD,ADC,ACD}: complex eigs [0.0944+0.2334j 0.0944-0.2334j]
+  corner invasion graph: 17 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 2.7e-48, max 1.5e-32; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD+NDD x100
+=== tau=3: reward omega=1 alpha=0.8 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.8, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 41
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [-0.004+0.2271j -0.004-0.2271j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0089+0.2146j -0.0089-0.2146j]
+    face {NDC,NCD,ADC}: complex eigs [0.1243+0.1644j 0.1243-0.1644j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    face {NDC,ADC,ACD}: complex eigs [-0.1226+0.1609j -0.1226-0.1609j]
+    face {NCC,ADC,ACD}: complex eigs [0.0539+0.1166j 0.0539-0.1166j]
+  corner invasion graph: 17 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 1.1e-16, max 1.1e-16; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD+NDD x100
+=== tau=3: reward omega=1 alpha=0.9 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.9, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 40
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [0.0128+0.238j 0.0128-0.238j]
+    face {NDC,NCD,ADD}: complex eigs [-0.005+0.1982j -0.005-0.1982j]
+    face {NDC,NCD,ADC}: complex eigs [0.1282+0.1802j 0.1282-0.1802j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    face {NDC,ADC,ACD}: complex eigs [-0.1196+0.1804j -0.1196-0.1804j]
+    face {NCC,ADC,ACD}: complex eigs [0.0269+0.175j 0.0269-0.175j]
+  corner invasion graph: 17 strict edges; directed cycles: NDC->NCD->ACD->ADC->NDC
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 2.9e-188, max 1.1e-16; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD+NDD x100
+=== tau=3: reward omega=1 alpha=1.0 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=1.0, omega=1.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 42
+  rest points with a complex within-face eigenvalue pair: 6
+    face {NDD,ADC,ACD}: complex eigs [0.026+0.2452j 0.026-0.2452j]
+    face {NDC,NCD,ADD}: complex eigs [-0.0011+0.1774j -0.0011-0.1774j]
+    face {NDC,NCD,ADC}: complex eigs [0.1321+0.1921j 0.1321-0.1921j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    face {NDC,ADC,ACD}: complex eigs [-0.1167+0.1956j -0.1167-0.1956j]
+    face {NCC,ADC,ACD}: complex eigs [0.0165+0.1871j 0.0165-0.1871j]
+  corner invasion graph: 16 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 7.8e-295, max 2.4e-209; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): ADD x54; ADD+ADC x45; NDD x1
+=== tau=3: punishment omega=0 alpha=0.0 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.0, omega=0.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 75
+  rest points with a complex within-face eigenvalue pair: 1
+    face {NDC,NCD,ACD}: complex eigs [-0.1829+0.1825j -0.1829-0.1825j]
+  corner invasion graph: 13 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 3.5e-220, max 3.3e-07; ICs ending with realised cooperation >0.5: 0.00
+  end states (strategies >5%): NDD+ACD x91; NDD+NCD x7; NDD x2
+=== tau=3: punishment omega=0 alpha=0.6 ===
+  params: G=5, r=3.0, tau=3, eps=0.3, alpha=0.6, omega=0.0, delta=0.3
+  faces scanned: 247; relative-interior rest points found: 86
+  rest points with a complex within-face eigenvalue pair: 10
+    face {NDC,NCD,ADD}: complex eigs [-0.0324+0.2564j -0.0324-0.2564j]
+    face {NDC,NCD,ACD}: complex eigs [-0.1595+0.1437j -0.1595-0.1437j]
+    face {NDC,NCD,ACC}: complex eigs [-0.0263+0.2046j -0.0263-0.2046j]
+    face {NCD,ADC,ACD}: complex eigs [0.0915+0.1551j 0.0915-0.1551j]
+    face {NCD,ADC,ACC}: complex eigs [0.1045+0.0162j 0.1045-0.0162j]
+    face {NCC,ADC,ACD}: complex eigs [0.0115+0.1719j 0.0115-0.1719j]
+    face {NDC,NCD,ADD,ACD}: complex eigs [-0.1313+0.2138j -0.1313-0.2138j]
+    face {NDC,NCD,ADD,ACC}: complex eigs [-0.0342+0.2061j -0.0342-0.2061j]
+    face {NDC,NCD,ADC,ACD}: complex eigs [-0.0399+0.2786j -0.0399-0.2786j]
+    face {NDC,NCD,ADC,ACC}: complex eigs [0.0039+0.1188j 0.0039-0.1188j]
+  corner invasion graph: 12 strict edges; directed cycles: none
+  integration (100 random interior ICs, T=2000): late-time excess (non-monotone) variation median 1.4e-291, max 2.5e-56; ICs ending with realised cooperation >0.5: 0.28
+  end states (strategies >5%): NDD x63; ACD+NDD x28; NDD+NCD x9
+
+=== SUMMARY ===
+  tau=4 institution-free             rest pts= 40 rotating=5 corner cycles=0 late excess var max=2.1e-286 coop-ending ICs=0.00
+  tau=4 reward omega=1 alpha=0.0     rest pts= 90 rotating=4 corner cycles=0 late excess var max=2.3e-15 coop-ending ICs=0.99
+  tau=4 reward omega=1 alpha=0.4     rest pts= 92 rotating=8 corner cycles=0 late excess var max=4.4e-15 coop-ending ICs=0.00
+  tau=4 reward omega=1 alpha=0.75    rest pts= 45 rotating=6 corner cycles=1 late excess var max=6.4e-263 coop-ending ICs=0.00
+  tau=4 reward omega=1 alpha=0.8     rest pts= 45 rotating=6 corner cycles=1 late excess var max=3.1e-25 coop-ending ICs=0.00
+  tau=4 reward omega=1 alpha=0.9     rest pts= 45 rotating=6 corner cycles=1 late excess var max=1.0e-51 coop-ending ICs=0.00
+  tau=4 reward omega=1 alpha=1.0     rest pts= 44 rotating=5 corner cycles=1 late excess var max=4.1e-25 coop-ending ICs=0.00
+  tau=4 punishment omega=0 alpha=0.0 rest pts= 88 rotating=0 corner cycles=0 late excess var max=2.0e-04 coop-ending ICs=0.84
+  tau=4 punishment omega=0 alpha=0.6 rest pts= 83 rotating=4 corner cycles=0 late excess var max=1.9e-16 coop-ending ICs=0.20
+  tau=3 institution-free             rest pts= 36 rotating=5 corner cycles=0 late excess var max=2.2e-09 coop-ending ICs=0.00
+  tau=3 reward omega=1 alpha=0.0     rest pts= 79 rotating=3 corner cycles=0 late excess var max=7.2e-35 coop-ending ICs=1.00
+  tau=3 reward omega=1 alpha=0.4     rest pts= 93 rotating=7 corner cycles=0 late excess var max=3.3e-16 coop-ending ICs=0.00
+  tau=3 reward omega=1 alpha=0.75    rest pts= 42 rotating=6 corner cycles=1 late excess var max=1.5e-32 coop-ending ICs=0.00
+  tau=3 reward omega=1 alpha=0.8     rest pts= 41 rotating=6 corner cycles=1 late excess var max=1.1e-16 coop-ending ICs=0.00
+  tau=3 reward omega=1 alpha=0.9     rest pts= 40 rotating=6 corner cycles=1 late excess var max=1.1e-16 coop-ending ICs=0.00
+  tau=3 reward omega=1 alpha=1.0     rest pts= 42 rotating=6 corner cycles=0 late excess var max=2.4e-209 coop-ending ICs=0.00
+  tau=3 punishment omega=0 alpha=0.0 rest pts= 75 rotating=1 corner cycles=0 late excess var max=3.3e-07 coop-ending ICs=0.00
+  tau=3 punishment omega=0 alpha=0.6 rest pts= 86 rotating=10 corner cycles=0 late excess var max=2.5e-56 coop-ending ICs=0.28

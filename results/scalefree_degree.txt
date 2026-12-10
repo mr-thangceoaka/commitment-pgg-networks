@@ -1,0 +1,46 @@
+fermi  tau_frac=0.8 alpha=0.0: coop 0.989+/-0.017  realised 0.991
+     deg 2-2 (n~1244): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 3-3 (n~497): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 4-5 (n~404): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 6-10 (n~238): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 11-30 (n~101): j=C 0.99  ACC+ACD 0.98  realised 0.99
+     deg 31-max (n~17): j=C 0.99  ACC+ACD 0.99  realised 0.99
+fermi  tau_frac=0.8 alpha=0.6: coop 0.990+/-0.013  realised 0.993
+     deg 2-2 (n~1244): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 3-3 (n~497): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 4-5 (n~404): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 6-10 (n~238): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 11-30 (n~101): j=C 0.99  ACC+ACD 0.99  realised 0.99
+     deg 31-max (n~17): j=C 0.99  ACC+ACD 0.99  realised 0.99
+fermi  tau_frac=0.8 alpha=0.9: coop 0.493+/-0.518  realised 0.655
+     deg 2-2 (n~1244): j=C 0.49  ACC+ACD 0.48  realised 0.66
+     deg 3-3 (n~497): j=C 0.48  ACC+ACD 0.47  realised 0.65
+     deg 4-5 (n~404): j=C 0.49  ACC+ACD 0.48  realised 0.65
+     deg 6-10 (n~238): j=C 0.49  ACC+ACD 0.48  realised 0.66
+     deg 11-30 (n~101): j=C 0.50  ACC+ACD 0.49  realised 0.66
+     deg 31-max (n~17): j=C 0.53  ACC+ACD 0.53  realised 0.70
+santos tau_frac=0.8 alpha=0.0: coop 0.777+/-0.231  realised 0.779
+     deg 2-2 (n~1244): j=C 0.77  ACC+ACD 0.76  realised 0.78
+     deg 3-3 (n~497): j=C 0.76  ACC+ACD 0.76  realised 0.76
+     deg 4-5 (n~404): j=C 0.78  ACC+ACD 0.78  realised 0.79
+     deg 6-10 (n~238): j=C 0.78  ACC+ACD 0.78  realised 0.80
+     deg 11-30 (n~101): j=C 0.76  ACC+ACD 0.76  realised 0.82
+     deg 31-max (n~17): j=C 0.65  ACC+ACD 0.65  realised 0.73
+santos tau_frac=0.8 alpha=0.6: coop 0.611+/-0.327  realised 0.759
+     deg 2-2 (n~1244): j=C 0.60  ACC+ACD 0.60  realised 0.75
+     deg 3-3 (n~497): j=C 0.62  ACC+ACD 0.61  realised 0.74
+     deg 4-5 (n~404): j=C 0.62  ACC+ACD 0.62  realised 0.77
+     deg 6-10 (n~238): j=C 0.64  ACC+ACD 0.64  realised 0.80
+     deg 11-30 (n~101): j=C 0.63  ACC+ACD 0.62  realised 0.79
+     deg 31-max (n~17): j=C 0.53  ACC+ACD 0.53  realised 0.77
+santos tau_frac=0.8 alpha=0.9: coop 0.530+/-0.363  realised 0.762
+     deg 2-2 (n~1244): j=C 0.53  ACC+ACD 0.53  realised 0.76
+     deg 3-3 (n~497): j=C 0.52  ACC+ACD 0.52  realised 0.73
+     deg 4-5 (n~404): j=C 0.53  ACC+ACD 0.52  realised 0.76
+     deg 6-10 (n~238): j=C 0.53  ACC+ACD 0.53  realised 0.79
+     deg 11-30 (n~101): j=C 0.56  ACC+ACD 0.56  realised 0.82
+     deg 31-max (n~17): j=C 0.56  ACC+ACD 0.56  realised 0.87
+fermi  tau_frac=0.6 alpha=0.0: coop 0.979+/-0.037  realised 0.944
+fermi  tau_frac=0.6 alpha=0.6: coop 0.676+/-0.561  realised 0.947
+fermi  tau_frac=0.6 alpha=0.9: coop 0.652+/-0.565  realised 0.942
+SCALEFREE_DEGREE DONE 26 s

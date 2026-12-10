@@ -1,0 +1,489 @@
+=== tau=4: institution-free ===
+  face {NDD,ADC,ACD} at NDD=0.386, ADC=0.140, ACD=0.474
+    within-face eigs [-0.0121+0.2737j -0.0121-0.2737j]
+    invaded from outside by: ADD (+0.200)
+    within-face flow: damped to the rest point; end NDD=0.386, ADC=0.140, ACD=0.474
+    full system from there: late s.d. 1.2e-03; end NDD=0.952, ADD=0.048
+  face {NDC,NCD,ADD} at NDC=0.057, NCD=0.102, ADD=0.841
+    within-face eigs [-0.0208+0.1619j -0.0208-0.1619j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.057, NCD=0.102, ADD=0.841
+    full system from there: late s.d. 1.3e-03; end NDD=0.800, NCD=0.146, ADD=0.054
+  face {NDC,ADC,ACD} at NDC=0.386, ADC=0.201, ACD=0.413
+    within-face eigs [-0.1326+0.2763j -0.1326-0.2763j]
+    invaded from outside by: NDD (+0.343), NCD (+0.286), ADD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.386, ADC=0.201, ACD=0.413
+    full system from there: late s.d. 1.2e-03; end NDD=0.902, NCD=0.049, ADD=0.050
+  face {NCD,ADC,ACD} at NCD=0.386, ADC=0.270, ACD=0.345
+    within-face eigs [0.0513+0.3199j 0.0513-0.3199j]
+    invaded from outside by: NDD (+0.057), ADD (+0.200)
+    within-face flow: spirals out to the face boundary; end NCD=0.936, ACD=0.064
+    full system from there: late s.d. 1.3e-03; end NDD=0.856, NCD=0.092, ADD=0.051
+  face {NCC,ADC,ACD} at NCC=0.386, ADC=0.331, ACD=0.283
+    within-face eigs [-0.0692+0.318j -0.0692-0.318j]
+    invaded from outside by: NDD (+0.400), NDC (+0.057), NCD (+0.343), ADD (+0.200)
+    within-face flow: damped to the rest point; end NCC=0.386, ADC=0.331, ACD=0.283
+    full system from there: late s.d. 1.2e-03; end NDD=0.899, NCD=0.052, ADD=0.050
+=== tau=4: reward omega=1 alpha=0.0 ===
+  face {NDC,NCD,ADD} at NDC=0.057, NCD=0.102, ADD=0.841
+    within-face eigs [-0.0208+0.1619j -0.0208-0.1619j]
+    invaded from outside by: NDD (+0.200), ACD (+0.966), ACC (+0.918)
+    within-face flow: damped to the rest point; end NDC=0.057, NCD=0.102, ADD=0.841
+    full system from there: late s.d. 4.7e-11; end NDD=0.063, ADD=0.198, ACD=0.739
+  face {NDC,NCD,ACC} at NDC=0.019, NCD=0.140, ACC=0.841
+    within-face eigs [0.0117+0.1107j 0.0117-0.1107j]
+    invaded from outside by: NDD (+0.200), ADD (+0.108), ADC (+0.059), ACD (+0.049)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 1.9e-04; end NDD=0.379, NCD=0.590, ADD=0.026
+  face {NDC,ADD,ACC} at NDC=0.401, ADD=0.389, ACC=0.210
+    within-face eigs [-0.1793+0.1273j -0.1793-0.1273j]
+    invaded from outside by: NDD (+0.349), NCD (+0.297), ACD (+0.211)
+    within-face flow: damped to the rest point; end NDC=0.401, ADD=0.389, ACC=0.210
+    full system from there: late s.d. 3.8e-11; end NDD=0.063, ADD=0.198, ACD=0.739
+  face {NDC,NCD,ADD,ACC} at NDC=0.057, NCD=0.102, ADD=0.229, ACC=0.612
+    within-face eigs [-0.0049+0.1734j -0.0049-0.1734j -0.0928+0.j    ]
+    invaded from outside by: NDD (+0.200), ACD (+0.049)
+    within-face flow: damped to the rest point; end NDC=0.057, NCD=0.102, ADD=0.229, ACC=0.612
+    full system from there: late s.d. 2.5e-14; end NDD=0.063, ADD=0.198, ACD=0.739
+=== tau=4: reward omega=1 alpha=0.4 ===
+  face {NDD,ADD,ACD} at NDD=0.065, ADD=0.520, ACD=0.415
+    within-face eigs [-0.1528+0.0134j -0.1528-0.0134j]
+    invaded from outside by: none (saturated)
+    within-face flow: damped to the rest point; end NDD=0.065, ADD=0.520, ACD=0.415
+    full system from there: late s.d. 1.6e-14; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDD,ADC,ACD} at NDD=0.199, ADC=0.288, ACD=0.513
+    within-face eigs [-0.0797+0.1949j -0.0797-0.1949j]
+    invaded from outside by: ADD (+0.072)
+    within-face flow: damped to the rest point; end NDD=0.199, ADC=0.288, ACD=0.513
+    full system from there: late s.d. 2.2e-11; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDC,NCD,ADD} at NDC=0.098, NCD=0.061, ADD=0.841
+    within-face eigs [-0.0236+0.1636j -0.0236-0.1636j]
+    invaded from outside by: NDD (+0.200), ACD (+0.439), ACC (+0.391)
+    within-face flow: damped to the rest point; end NDC=0.098, NCD=0.061, ADD=0.841
+    full system from there: late s.d. 6.2e-12; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDC,NCD,ACC} at NDC=0.019, NCD=0.140, ACC=0.841
+    within-face eigs [0.0117+0.1107j 0.0117-0.1107j]
+    invaded from outside by: NDD (+0.200), ADD (+0.225), ADC (+0.176), ACD (+0.049)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 2.9e-12; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDC,ADD,ACD} at NDC=0.081, ADD=0.507, ACD=0.413
+    within-face eigs [-0.1544+0.023j -0.1544-0.023j]
+    invaded from outside by: NDD (+0.114)
+    within-face flow: damped to the rest point; end NDC=0.081, ADD=0.507, ACD=0.413
+    full system from there: late s.d. 1.2e-14; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDC,ADC,ACD} at NDC=0.202, ADC=0.282, ACD=0.516
+    within-face eigs [-0.1211+0.1924j -0.1211-0.1924j]
+    invaded from outside by: NDD (+0.238), NCD (+0.076), ADD (+0.074)
+    within-face flow: damped to the rest point; end NDC=0.202, ADC=0.282, ACD=0.516
+    full system from there: late s.d. 2.2e-11; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDC,NCD,ADD,ACC} at NDC=0.098, NCD=0.061, ADD=0.514, ACC=0.327
+    within-face eigs [-0.0172+0.1717j -0.0172-0.1717j -0.1455+0.j    ]
+    invaded from outside by: NDD (+0.200), ACD (+0.049)
+    within-face flow: damped to the rest point; end NDC=0.098, NCD=0.061, ADD=0.514, ACC=0.327
+    full system from there: late s.d. 8.7e-15; end NDD=0.065, ADD=0.520, ACD=0.415
+  face {NDC,NCD,ADC,ACD} at NDC=0.112, NCD=0.048, ADC=0.367, ACD=0.474
+    within-face eigs [-0.0643+0.2179j -0.0643-0.2179j -0.0528+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.049)
+    within-face flow: damped to the rest point; end NDC=0.112, NCD=0.048, ADC=0.367, ACD=0.474
+    full system from there: late s.d. 2.4e-11; end NDD=0.065, ADD=0.520, ACD=0.415
+=== tau=4: reward omega=1 alpha=0.75 ===
+  face {NDD,ADC,ACD} at NDD=0.327, ADC=0.251, ACD=0.421
+    within-face eigs [-0.0011+0.2883j -0.0011-0.2883j]
+    invaded from outside by: ADD (+0.159)
+    within-face flow: damped to the rest point; end NDD=0.327, ADC=0.251, ACD=0.422
+    full system from there: late s.d. 3.4e-03; end NDD=0.872, ADD=0.127
+  face {NDC,NCD,ADD} at NDC=0.134, NCD=0.025, ADD=0.841
+    within-face eigs [-0.026+0.1212j -0.026-0.1212j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.134, NCD=0.025, ADD=0.841
+    full system from there: late s.d. 3.1e-03; end NDD=0.877, ADD=0.123
+  face {NDC,NCD,ACC} at NDC=0.019, NCD=0.140, ACC=0.841
+    within-face eigs [0.0117+0.1107j 0.0117-0.1107j]
+    invaded from outside by: NDD (+0.200), ADD (+0.327), ADC (+0.278), ACD (+0.049)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 3.1e-03; end NDD=0.876, ADD=0.123
+  face {NDC,ADC,ACD} at NDC=0.321, ADC=0.291, ACD=0.388
+    within-face eigs [-0.0977+0.286j -0.0977-0.286j]
+    invaded from outside by: NDD (+0.315), NCD (+0.230), ADD (+0.154)
+    within-face flow: damped to the rest point; end NDC=0.321, ADC=0.291, ACD=0.388
+    full system from there: late s.d. 3.4e-03; end NDD=0.872, ADD=0.128
+  face {NCD,ADC,ACD} at NCD=0.291, ADC=0.445, ACD=0.264
+    within-face eigs [0.0576+0.2479j 0.0576-0.2479j]
+    invaded from outside by: NDD (+0.101), ADD (+0.133)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 3.4e-03; end NDD=0.872, ADD=0.128
+  face {NCC,ADC,ACD} at NCC=0.283, ADC=0.475, ACD=0.242
+    within-face eigs [-0.0196+0.258j -0.0196-0.258j]
+    invaded from outside by: NDD (+0.400), NDC (+0.106), NCD (+0.294), ADD (+0.128)
+    within-face flow: damped to the rest point; end NCC=0.283, ADC=0.475, ACD=0.242
+    full system from there: late s.d. 3.4e-03; end NDD=0.872, ADD=0.128
+=== tau=4: reward omega=1 alpha=0.8 ===
+  face {NDD,ADC,ACD} at NDD=0.341, ADC=0.246, ACD=0.414
+    within-face eigs [0.0068+0.295j 0.0068-0.295j]
+    invaded from outside by: ADD (+0.168)
+    within-face flow: sustained oscillation on the face (s.d. 0.193); end NDD=0.609, ADC=0.132, ACD=0.259
+    full system from there: late s.d. 4.0e-03; end NDD=0.789, ADD=0.211
+  face {NDC,NCD,ADD} at NDC=0.139, NCD=0.020, ADD=0.841
+    within-face eigs [-0.0263+0.1096j -0.0263-0.1096j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.139, NCD=0.020, ADD=0.841
+    full system from there: late s.d. 4.0e-03; end NDD=0.789, ADD=0.211
+  face {NDC,NCD,ACC} at NDC=0.019, NCD=0.140, ACC=0.841
+    within-face eigs [0.0117+0.1107j 0.0117-0.1107j]
+    invaded from outside by: NDD (+0.200), ADD (+0.342), ADC (+0.293), ACD (+0.049)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 3.9e-03; end NDD=0.790, ADD=0.210
+  face {NDC,ADC,ACD} at NDC=0.336, ADC=0.290, ACD=0.375
+    within-face eigs [-0.0955+0.2935j -0.0955-0.2935j]
+    invaded from outside by: NDD (+0.322), NCD (+0.244), ADD (+0.165)
+    within-face flow: damped to the rest point; end NDC=0.336, ADC=0.290, ACD=0.375
+    full system from there: late s.d. 4.1e-03; end NDD=0.788, ADD=0.212
+  face {NCD,ADC,ACD} at NCD=0.316, ADC=0.420, ACD=0.264
+    within-face eigs [0.0669+0.2677j 0.0669-0.2677j]
+    invaded from outside by: NDD (+0.087), ADD (+0.151)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 4.1e-03; end NDD=0.788, ADD=0.212
+  face {NCC,ADC,ACD} at NCC=0.309, ADC=0.459, ACD=0.232
+    within-face eigs [-0.0216+0.2748j -0.0216-0.2748j]
+    invaded from outside by: NDD (+0.400), NDC (+0.091), NCD (+0.309), ADD (+0.146)
+    within-face flow: damped to the rest point; end NCC=0.309, ADC=0.459, ACD=0.232
+    full system from there: late s.d. 4.1e-03; end NDD=0.788, ADD=0.212
+=== tau=4: reward omega=1 alpha=0.9 ===
+  face {NDD,ADC,ACD} at NDD=0.365, ADC=0.235, ACD=0.401
+    within-face eigs [0.0205+0.3053j 0.0205-0.3053j]
+    invaded from outside by: ADD (+0.185)
+    within-face flow: sustained oscillation on the face (s.d. 0.288); end NDD=0.764, ADC=0.046, ACD=0.190
+    full system from there: late s.d. 8.9e-16; end NDD=0.167, ADD=0.833
+  face {NDC,NCD,ADD} at NDC=0.149, NCD=0.010, ADD=0.841
+    within-face eigs [-0.027+0.077j -0.027-0.077j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.149, NCD=0.010, ADD=0.841
+    full system from there: late s.d. 3.3e-16; end NDD=0.167, ADD=0.833
+  face {NDC,NCD,ACC} at NDC=0.019, NCD=0.140, ACC=0.841
+    within-face eigs [0.0117+0.1107j 0.0117-0.1107j]
+    invaded from outside by: NDD (+0.200), ADD (+0.371), ADC (+0.322), ACD (+0.049)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 8.9e-16; end NDD=0.167, ADD=0.833
+  face {NDC,ADC,ACD} at NDC=0.362, ADC=0.288, ACD=0.350
+    within-face eigs [-0.0917+0.3052j -0.0917-0.3052j]
+    invaded from outside by: NDD (+0.334), NCD (+0.267), ADD (+0.183)
+    within-face flow: damped to the rest point; end NDC=0.362, ADC=0.288, ACD=0.350
+    full system from there: late s.d. 8.9e-16; end NDD=0.167, ADD=0.833
+  face {NCD,ADC,ACD} at NCD=0.356, ADC=0.382, ACD=0.262
+    within-face eigs [0.0827+0.293j 0.0827-0.293j]
+    invaded from outside by: NDD (+0.069), ADD (+0.179)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 8.9e-16; end NDD=0.167, ADD=0.833
+  face {NCC,ADC,ACD} at NCC=0.351, ADC=0.434, ACD=0.215
+    within-face eigs [-0.0239+0.2948j -0.0239-0.2948j]
+    invaded from outside by: NDD (+0.400), NDC (+0.071), NCD (+0.329), ADD (+0.176)
+    within-face flow: damped to the rest point; end NCC=0.351, ADC=0.434, ACD=0.215
+    full system from there: late s.d. 8.9e-16; end NDD=0.167, ADD=0.833
+=== tau=4: reward omega=1 alpha=1.0 ===
+  face {NDD,ADC,ACD} at NDD=0.386, ADC=0.225, ACD=0.390
+    within-face eigs [0.032+0.3128j 0.032-0.3128j]
+    invaded from outside by: ADD (+0.200)
+    within-face flow: spirals out to the face boundary; end NDD=0.833, ACD=0.167
+    full system from there: late s.d. 9.0e-05; end ADD=0.999
+  face {NDC,NCD,ACC} at NDC=0.019, NCD=0.140, ACC=0.841
+    within-face eigs [0.0117+0.1107j 0.0117-0.1107j]
+    invaded from outside by: NDD (+0.200), ADD (+0.400), ADC (+0.351), ACD (+0.049)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 9.1e-05; end ADD=0.999
+  face {NDC,ADC,ACD} at NDC=0.386, ADC=0.286, ACD=0.328
+    within-face eigs [-0.0885+0.3134j -0.0885-0.3134j]
+    invaded from outside by: NDD (+0.343), NCD (+0.286), ADD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.386, ADC=0.286, ACD=0.328
+    full system from there: late s.d. 9.0e-05; end ADD=0.999
+  face {NCD,ADC,ACD} at NCD=0.386, ADC=0.354, ACD=0.260
+    within-face eigs [0.0954+0.3082j 0.0954-0.3082j]
+    invaded from outside by: NDD (+0.057), ADD (+0.200)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 1.0e-04; end ADD=0.999
+  face {NCC,ADC,ACD} at NCC=0.386, ADC=0.415, ACD=0.199
+    within-face eigs [-0.0251+0.3045j -0.0251-0.3045j]
+    invaded from outside by: NDD (+0.400), NDC (+0.057), NCD (+0.343), ADD (+0.200)
+    within-face flow: damped to the rest point; end NCC=0.386, ADC=0.415, ACD=0.199
+    full system from there: late s.d. 9.0e-05; end ADD=0.999
+=== tau=4: punishment omega=0 alpha=0.0 ===
+  no rotating rest point on any face
+=== tau=4: punishment omega=0 alpha=0.6 ===
+  face {NDC,NCD,ADD} at NDC=0.078, NCD=0.081, ADD=0.841
+    within-face eigs [-0.0222+0.1685j -0.0222-0.1685j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.078, NCD=0.081, ADD=0.841
+    full system from there: late s.d. 1.4e-03; end NDD=0.866, NCD=0.076, ADD=0.057
+  face {NCD,ADC,ACD} at NCD=0.251, ADC=0.382, ACD=0.367
+    within-face eigs [0.0638+0.2493j 0.0638-0.2493j]
+    invaded from outside by: NDD (+0.126), ADD (+0.106)
+    within-face flow: spirals out to the face boundary; end NCD=0.015, ACD=0.985
+    full system from there: late s.d. 1.4e-03; end NDD=0.933, NCD=0.013, ADD=0.054
+  face {NCC,ADC,ACD} at NCC=0.256, ADC=0.392, ACD=0.352
+    within-face eigs [-0.0008+0.2429j -0.0008-0.2429j]
+    invaded from outside by: NDD (+0.400), NDC (+0.122), NCD (+0.278), ADD (+0.109)
+    within-face flow: sustained oscillation on the face (s.d. 0.000); end NCC=0.256, ADC=0.392, ACD=0.352
+    full system from there: late s.d. 2.6e-15; end NDD=0.089, ACD=0.911
+  face {NDC,NCD,ADC,ACD} at NDC=0.084, NCD=0.075, ADC=0.264, ACD=0.577
+    within-face eigs [-0.0639+0.1988j -0.0639-0.1988j  0.0739+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.049)
+    within-face flow: spirals out to the face boundary; end NDC=0.098, ACD=0.902
+    full system from there: late s.d. 2.6e-15; end NDD=0.089, ACD=0.911
+=== tau=3: institution-free ===
+  face {NDD,ADC,ACD} at NDD=0.614, ADC=0.026, ACD=0.360
+    within-face eigs [-0.0537+0.1177j -0.0537-0.1177j]
+    invaded from outside by: ADD (+0.200)
+    within-face flow: damped to the rest point; end NDD=0.614, ADC=0.026, ACD=0.360
+    full system from there: late s.d. 3.6e-04; end NDD=0.990
+  face {NDC,NCD,ADD} at NDC=0.169, NCD=0.217, ADD=0.614
+    within-face eigs [-0.0402+0.2534j -0.0402-0.2534j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.169, NCD=0.217, ADD=0.614
+    full system from there: late s.d. 4.6e-04; end NDD=0.902, NCD=0.085, ADD=0.012
+  face {NDC,NCD,ACD} at NDC=0.202, NCD=0.184, ACD=0.614
+    within-face eigs [-0.1829+0.1825j -0.1829-0.1825j]
+    invaded from outside by: NDD (+0.200), ADD (+0.335), ADC (+0.269)
+    within-face flow: damped to the rest point; end NDC=0.202, NCD=0.184, ACD=0.614
+    full system from there: late s.d. 4.7e-04; end NDD=0.898, NCD=0.090, ADD=0.013
+  face {NCD,ADC,ACD} at NCD=0.614, ADC=0.250, ACD=0.136
+    within-face eigs [0.0794+0.234j 0.0794-0.234j]
+    invaded from outside by: NDD (+0.065), ADD (+0.200)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 4.6e-04; end NDD=0.900, NCD=0.088, ADD=0.012
+  face {NCC,ADC,ACD} at NCC=0.614, ADC=0.217, ACD=0.169
+    within-face eigs [-0.0633+0.2488j -0.0633-0.2488j]
+    invaded from outside by: NDD (+0.400), NDC (+0.065), NCD (+0.335), ADD (+0.200)
+    within-face flow: damped to the rest point; end NCC=0.614, ADC=0.217, ACD=0.169
+    full system from there: late s.d. 4.1e-04; end NDD=0.936, NCD=0.053, ADD=0.011
+=== tau=3: reward omega=1 alpha=0.0 ===
+  face {NDC,NCD,ADD} at NDC=0.169, NCD=0.217, ADD=0.614
+    within-face eigs [-0.0402+0.2534j -0.0402-0.2534j]
+    invaded from outside by: NDD (+0.200), ACD (+0.921), ACC (+0.855)
+    within-face flow: damped to the rest point; end NDC=0.169, NCD=0.217, ADD=0.614
+    full system from there: late s.d. 7.8e-16; end NDD=0.278, ADD=0.026, ACD=0.696
+  face {NDC,NCD,ACC} at NDC=0.142, NCD=0.243, ACC=0.614
+    within-face eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    invaded from outside by: NDD (+0.200), ADD (+0.055), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.142, NCD=0.243, ACC=0.614
+    full system from there: late s.d. 1.8e-13; end NDD=0.278, ADD=0.026, ACD=0.696
+  face {NDC,NCD,ADD,ACC} at NDC=0.169, NCD=0.217, ADD=0.085, ACC=0.529
+    within-face eigs [-0.0105+0.2626j -0.0105-0.2626j -0.0512+0.j    ]
+    invaded from outside by: NDD (+0.200), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.169, NCD=0.217, ADD=0.085, ACC=0.529
+    full system from there: late s.d. 7.8e-16; end NDD=0.278, ADD=0.026, ACD=0.696
+=== tau=3: reward omega=1 alpha=0.4 ===
+  face {NDD,ADC,ACD} at NDD=0.366, ADC=0.175, ACD=0.459
+    within-face eigs [-0.1137+0.1157j -0.1137-0.1157j]
+    invaded from outside by: ADD (+0.057)
+    within-face flow: damped to the rest point; end NDD=0.366, ADC=0.175, ACD=0.459
+    full system from there: late s.d. 6.1e-16; end NDD=0.256, ADD=0.344, ACD=0.400
+  face {NDC,NCD,ADD} at NDC=0.234, NCD=0.151, ADD=0.614
+    within-face eigs [-0.0246+0.2514j -0.0246-0.2514j]
+    invaded from outside by: NDD (+0.200), ACD (+0.418), ACC (+0.353)
+    within-face flow: damped to the rest point; end NDC=0.234, NCD=0.151, ADD=0.614
+    full system from there: late s.d. 1.0e-15; end NDD=0.256, ADD=0.344, ACD=0.400
+  face {NDC,NCD,ACC} at NDC=0.142, NCD=0.243, ACC=0.614
+    within-face eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    invaded from outside by: NDD (+0.200), ADD (+0.193), ADC (+0.128), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.142, NCD=0.243, ACC=0.614
+    full system from there: late s.d. 1.0e-15; end NDD=0.256, ADD=0.344, ACD=0.400
+  face {NDC,NCD,ADD,ACD} at NDC=0.348, NCD=0.037, ADD=0.252, ACD=0.363
+    within-face eigs [-0.0889+0.1323j -0.0889-0.1323j -0.0976+0.j    ]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.348, NCD=0.037, ADD=0.252, ACD=0.363
+    full system from there: late s.d. 6.1e-16; end NDD=0.256, ADD=0.344, ACD=0.400
+  face {NDC,NCD,ADD,ACC} at NDC=0.234, NCD=0.151, ADD=0.334, ACC=0.281
+    within-face eigs [-0.0094+0.2607j -0.0094-0.2607j -0.1262+0.j    ]
+    invaded from outside by: NDD (+0.200), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.234, NCD=0.151, ADD=0.334, ACC=0.281
+    full system from there: late s.d. 1.2e-15; end NDD=0.256, ADD=0.344, ACD=0.400
+  face {NDC,NCD,ADC,ACD} at NDC=0.305, NCD=0.081, ADC=0.146, ACD=0.468
+    within-face eigs [-0.0866+0.2345j -0.0866-0.2345j -0.0418+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.305, NCD=0.081, ADC=0.146, ACD=0.468
+    full system from there: late s.d. 6.1e-16; end NDD=0.256, ADD=0.344, ACD=0.400
+  face {NDC,NCD,ADC,ACC} at NDC=0.124, NCD=0.261, ADC=0.252, ACC=0.363
+    within-face eigs [ 0.0474+0.2392j  0.0474-0.2392j -0.1039+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.065), ACD (+0.065)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 5.6e-16; end NDD=0.256, ADD=0.344, ACD=0.400
+=== tau=3: reward omega=1 alpha=0.75 ===
+  face {NDD,ADC,ACD} at NDD=0.536, ADC=0.166, ACD=0.298
+    within-face eigs [-0.0141+0.2197j -0.0141-0.2197j]
+    invaded from outside by: ADD (+0.148)
+    within-face flow: damped to the rest point; end NDD=0.536, ADC=0.166, ACD=0.298
+    full system from there: late s.d. 1.4e-15; end NDD=0.333, ADD=0.667
+  face {NDC,NCD,ADD} at NDC=0.292, NCD=0.094, ADD=0.614
+    within-face eigs [-0.0109+0.2216j -0.0109-0.2216j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.292, NCD=0.094, ADD=0.614
+    full system from there: late s.d. 1.4e-15; end NDD=0.333, ADD=0.667
+  face {NDC,NCD,ADC} at NDC=0.068, NCD=0.318, ADC=0.614
+    within-face eigs [0.1223+0.1547j 0.1223-0.1547j]
+    invaded from outside by: NDD (+0.200), ADD (+0.065), ACD (+0.044)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 8.7e-05; end NDD=0.124, NCD=0.872
+  face {NDC,NCD,ACC} at NDC=0.142, NCD=0.243, ACC=0.614
+    within-face eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    invaded from outside by: NDD (+0.200), ADD (+0.314), ADC (+0.248), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.142, NCD=0.243, ACC=0.614
+    full system from there: late s.d. 1.4e-15; end NDD=0.333, ADD=0.667
+  face {NDC,ADC,ACD} at NDC=0.553, ADC=0.085, ACD=0.362
+    within-face eigs [-0.1242+0.1491j -0.1242-0.1491j]
+    invaded from outside by: NDD (+0.305), NCD (+0.211), ADD (+0.159)
+    within-face flow: damped to the rest point; end NDC=0.553, ADC=0.085, ACD=0.362
+    full system from there: late s.d. 1.4e-15; end NDD=0.333, ADD=0.667
+  face {NDC,NCD,ADC,ACD} at NDC=0.110, NCD=0.275, ADC=0.547, ACD=0.067
+    within-face eigs [ 0.0944+0.2334j  0.0944-0.2334j -0.0316+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.065)
+    within-face flow: sustained oscillation on the face (s.d. 0.222); end NDC=0.046, NCD=0.116, ADC=0.384, ACD=0.454
+    full system from there: late s.d. 1.4e-15; end NDD=0.333, ADD=0.667
+=== tau=3: reward omega=1 alpha=0.8 ===
+  face {NDD,ADC,ACD} at NDD=0.555, ADC=0.159, ACD=0.286
+    within-face eigs [-0.004+0.2271j -0.004-0.2271j]
+    invaded from outside by: ADD (+0.160)
+    within-face flow: damped to the rest point; end NDD=0.555, ADC=0.159, ACD=0.286
+    full system from there: late s.d. 7.8e-16; end NDD=0.240, ADD=0.760
+  face {NDC,NCD,ADD} at NDC=0.300, NCD=0.085, ADD=0.614
+    within-face eigs [-0.0089+0.2146j -0.0089-0.2146j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.300, NCD=0.085, ADD=0.614
+    full system from there: late s.d. 7.8e-16; end NDD=0.240, ADD=0.760
+  face {NDC,NCD,ADC} at NDC=0.076, NCD=0.309, ADC=0.614
+    within-face eigs [0.1243+0.1644j 0.1243-0.1644j]
+    invaded from outside by: NDD (+0.200), ADD (+0.065)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 2.0e-05; end NDD=0.122, NCD=0.875
+  face {NDC,NCD,ACC} at NDC=0.142, NCD=0.243, ACC=0.614
+    within-face eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    invaded from outside by: NDD (+0.200), ADD (+0.331), ADC (+0.266), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.142, NCD=0.243, ACC=0.614
+    full system from there: late s.d. 7.8e-16; end NDD=0.240, ADD=0.760
+  face {NDC,ADC,ACD} at NDC=0.567, ADC=0.089, ACD=0.344
+    within-face eigs [-0.1226+0.1609j -0.1226-0.1609j]
+    invaded from outside by: NDD (+0.312), NCD (+0.224), ADD (+0.167)
+    within-face flow: damped to the rest point; end NDC=0.567, ADC=0.089, ACD=0.344
+    full system from there: late s.d. 7.8e-16; end NDD=0.240, ADD=0.760
+  face {NCC,ADC,ACD} at NCC=0.472, ADC=0.455, ACD=0.073
+    within-face eigs [0.0539+0.1166j 0.0539-0.1166j]
+    invaded from outside by: NDD (+0.400), NDC (+0.142), NCD (+0.258), ADD (+0.109)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 7.8e-16; end NDD=0.240, ADD=0.760
+=== tau=3: reward omega=1 alpha=0.9 ===
+  face {NDD,ADC,ACD} at NDD=0.588, ADC=0.146, ACD=0.266
+    within-face eigs [0.0128+0.238j 0.0128-0.238j]
+    invaded from outside by: ADD (+0.182)
+    within-face flow: sustained oscillation on the face (s.d. 0.192); end NDD=0.588, ADC=0.014, ACD=0.398
+    full system from there: late s.d. 6.3e-05; end NDD=0.105, ADD=0.895
+  face {NDC,NCD,ADD} at NDC=0.317, NCD=0.069, ADD=0.614
+    within-face eigs [-0.005+0.1982j -0.005-0.1982j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.317, NCD=0.069, ADD=0.614
+    full system from there: late s.d. 4.0e-08; end NDD=0.105, ADD=0.895
+  face {NDC,NCD,ADC} at NDC=0.093, NCD=0.293, ADC=0.614
+    within-face eigs [0.1282+0.1802j 0.1282-0.1802j]
+    invaded from outside by: NDD (+0.200), ADD (+0.065)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 2.6e-05; end NDD=0.127, NCD=0.870
+  face {NDC,NCD,ACC} at NDC=0.142, NCD=0.243, ACC=0.614
+    within-face eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    invaded from outside by: NDD (+0.200), ADD (+0.365), ADC (+0.300), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.142, NCD=0.243, ACC=0.614
+    full system from there: late s.d. 5.2e-05; end NDD=0.105, ADD=0.895
+  face {NDC,ADC,ACD} at NDC=0.591, ADC=0.096, ACD=0.312
+    within-face eigs [-0.1196+0.1804j -0.1196-0.1804j]
+    invaded from outside by: NDD (+0.324), NCD (+0.249), ADD (+0.184)
+    within-face flow: damped to the rest point; end NDC=0.591, ADC=0.096, ACD=0.312
+    full system from there: late s.d. 4.4e-05; end NDD=0.105, ADD=0.895
+  face {NCC,ADC,ACD} at NCC=0.561, ADC=0.369, ACD=0.070
+    within-face eigs [0.0269+0.175j 0.0269-0.175j]
+    invaded from outside by: NDD (+0.400), NDC (+0.091), NCD (+0.309), ADD (+0.164)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 1.3e-04; end NDD=0.105, ADD=0.895
+=== tau=3: reward omega=1 alpha=1.0 ===
+  face {NDD,ADC,ACD} at NDD=0.614, ADC=0.135, ACD=0.251
+    within-face eigs [0.026+0.2452j 0.026-0.2452j]
+    invaded from outside by: ADD (+0.200)
+    within-face flow: sustained oscillation on the face (s.d. 0.253); end NDD=0.792, ACD=0.208
+    full system from there: late s.d. 8.5e-05; end ADD=0.971, ADC=0.028
+  face {NDC,NCD,ADD} at NDC=0.333, NCD=0.052, ADD=0.614
+    within-face eigs [-0.0011+0.1774j -0.0011-0.1774j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: sustained oscillation on the face (s.d. 0.000); end NDC=0.333, NCD=0.052, ADD=0.614
+    full system from there: late s.d. 8.4e-05; end ADD=0.999
+  face {NDC,NCD,ADC} at NDC=0.109, NCD=0.276, ADC=0.614
+    within-face eigs [0.1321+0.1921j 0.1321-0.1921j]
+    invaded from outside by: NDD (+0.200), ADD (+0.065)
+    within-face flow: spirals out to the face boundary; end ADC=0.999
+    full system from there: late s.d. 5.2e-05; end NDD=0.135, NCD=0.862
+  face {NDC,NCD,ACC} at NDC=0.142, NCD=0.243, ACC=0.614
+    within-face eigs [-0.0106+0.2494j -0.0106-0.2494j]
+    invaded from outside by: NDD (+0.200), ADD (+0.400), ADC (+0.335), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.142, NCD=0.243, ACC=0.614
+    full system from there: late s.d. 8.5e-05; end ADD=0.969, ADC=0.030
+  face {NDC,ADC,ACD} at NDC=0.614, ADC=0.101, ACD=0.284
+    within-face eigs [-0.1167+0.1956j -0.1167-0.1956j]
+    invaded from outside by: NDD (+0.335), NCD (+0.269), ADD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.614, ADC=0.101, ACD=0.284
+    full system from there: late s.d. 8.5e-05; end ADD=0.972, ADC=0.026
+  face {NCC,ADC,ACD} at NCC=0.614, ADC=0.325, ACD=0.060
+    within-face eigs [0.0165+0.1871j 0.0165-0.1871j]
+    invaded from outside by: NDD (+0.400), NDC (+0.065), NCD (+0.335), ADD (+0.200)
+    within-face flow: spirals out to the face boundary; end ADC=1.000
+    full system from there: late s.d. 8.4e-05; end ADD=0.976, ADC=0.023
+=== tau=3: punishment omega=0 alpha=0.0 ===
+  face {NDC,NCD,ACD} at NDC=0.202, NCD=0.184, ACD=0.614
+    within-face eigs [-0.1829+0.1825j -0.1829-0.1825j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.202, NCD=0.184, ACD=0.614
+    full system from there: late s.d. 1.4e-15; end NDD=0.532, ACD=0.468
+=== tau=3: punishment omega=0 alpha=0.6 ===
+  face {NDC,NCD,ADD} at NDC=0.201, NCD=0.184, ADD=0.614
+    within-face eigs [-0.0324+0.2564j -0.0324-0.2564j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.201, NCD=0.184, ADD=0.614
+    full system from there: late s.d. 5.3e-04; end NDD=0.948, NCD=0.038, ADD=0.014
+  face {NDC,NCD,ACD} at NDC=0.300, NCD=0.085, ACD=0.614
+    within-face eigs [-0.1595+0.1437j -0.1595-0.1437j]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: damped to the rest point; end NDC=0.300, NCD=0.085, ACD=0.614
+    full system from there: late s.d. 2.0e-15; end NDD=0.368, ACD=0.632
+  face {NDC,NCD,ACC} at NDC=0.076, NCD=0.309, ACC=0.614
+    within-face eigs [-0.0263+0.2046j -0.0263-0.2046j]
+    invaded from outside by: NDD (+0.200), ACD (+0.065)
+    within-face flow: damped to the rest point; end NDC=0.076, NCD=0.309, ACC=0.614
+    full system from there: late s.d. 1.0e-15; end NDD=0.368, ACD=0.632
+  face {NCD,ADC,ACD} at NCD=0.502, ADC=0.401, ACD=0.097
+    within-face eigs [0.0915+0.1551j 0.0915-0.1551j]
+    invaded from outside by: NDD (+0.124), ADD (+0.126)
+    within-face flow: spirals out to the face boundary; end NCD=0.102, ACD=0.898
+    full system from there: late s.d. 5.1e-04; end NDD=0.957, NCD=0.029, ADD=0.014
+  face {NCD,ADC,ACC} at NCD=0.513, ADC=0.154, ACC=0.333
+    within-face eigs [0.1045+0.0162j 0.1045-0.0162j]
+    invaded from outside by: NDD (+0.117), ADD (+0.133), ACD (+0.133)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 5.0e-04; end NDD=0.958, NCD=0.029, ADD=0.014
+  face {NCC,ADC,ACD} at NCC=0.439, ADC=0.316, ACD=0.245
+    within-face eigs [0.0115+0.1719j 0.0115-0.1719j]
+    invaded from outside by: NDD (+0.400), NDC (+0.164), NCD (+0.236), ADD (+0.091)
+    within-face flow: spirals out to the face boundary; end NCC=0.129, ACD=0.871
+    full system from there: late s.d. 2.0e-15; end NDD=0.368, ACD=0.632
+  face {NDC,NCD,ADD,ACD} at NDC=0.244, NCD=0.141, ADD=0.179, ACD=0.435
+    within-face eigs [-0.1313+0.2138j -0.1313-0.2138j  0.0947+0.j    ]
+    invaded from outside by: NDD (+0.200)
+    within-face flow: spirals out to the face boundary; end NDC=0.201, NCD=0.184, ADD=0.614
+    full system from there: late s.d. 4.7e-04; end NDD=0.985, ADD=0.013
+  face {NDC,NCD,ADD,ACC} at NDC=0.076, NCD=0.309, ADD=0.100, ACC=0.514
+    within-face eigs [-0.0342+0.2061j -0.0342-0.2061j  0.0744+0.j    ]
+    invaded from outside by: NDD (+0.200), ACD (+0.065)
+    within-face flow: spirals out to the face boundary; end NDC=0.201, NCD=0.184, ADD=0.614
+    full system from there: late s.d. 5.5e-04; end NDD=0.940, NCD=0.046, ADD=0.015
+  face {NDC,NCD,ADC,ACD} at NDC=0.127, NCD=0.258, ADC=0.276, ACD=0.338
+    within-face eigs [-0.0399+0.2786j -0.0399-0.2786j  0.0676+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.065)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 2.0e-15; end NDD=0.368, ACD=0.632
+  face {NDC,NCD,ADC,ACC} at NDC=0.020, NCD=0.365, ADC=0.179, ACC=0.435
+    within-face eigs [0.0039+0.1188j 0.0039-0.1188j 0.0905+0.j    ]
+    invaded from outside by: NDD (+0.200), ADD (+0.065), ACD (+0.065)
+    within-face flow: spirals out to the face boundary; end NCD=1.000
+    full system from there: late s.d. 7.1e-04; end NDD=0.968, NCD=0.017, ADD=0.015

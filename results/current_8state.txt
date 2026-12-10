@@ -1,0 +1,49 @@
+=== institution-free (delta=0), beta=0.1 ===
+  pi: NDD 38.0%  NDC 3.4%  NCD 20.1%  NCC 1.3%  ADD 22.7%  ADC 3.1%  ACD 10.7%  ACC 0.6%
+  loop ACD -> ADD -> NDD -> ACD: edge currents +6.26e-04, +3.50e-04, +6.66e-04;  loop flux min = +3.50e-04
+  total |J| = 5.72e-03; loop flux / total |J| = +0.06
+  top 3-loop NDD->ACD->ADD->NDD: flux 3.50e-04
+  top 3-loop NDD->ACD->ADC->NDD: flux 3.12e-04
+  top 3-loop NDC->NCD->ADD->NDC: flux 1.78e-04
+=== institution-free (delta=0), beta=1.0 ===
+  pi: NDD 70.2%  NCD 15.8%  ADD 7.6%  ADC 1.7%  ACD 4.1%
+  loop ACD -> ADD -> NDD -> ACD: edge currents +2.05e-03, +2.76e-03, +3.09e-03;  loop flux min = +2.05e-03
+  total |J| = 1.55e-02; loop flux / total |J| = +0.13
+  top 3-loop NDD->ACD->ADD->NDD: flux 2.05e-03
+  top 3-loop NDD->ACD->ADC->NDD: flux 8.11e-04
+  top 3-loop NDD->NCD->ADD->NDD: flux 5.13e-04
+=== institution-free (delta=0), beta=10.0 ===
+  pi: NDD 80.9%  NCD 10.9%  ADD 3.7%  ADC 1.4%  ACD 2.7%
+  loop ACD -> ADD -> NDD -> ACD: edge currents +3.86e-03, +4.97e-03, +6.32e-03;  loop flux min = +3.86e-03
+  total |J| = 2.76e-02; loop flux / total |J| = +0.14
+  top 3-loop NDD->ACD->ADD->NDD: flux 3.86e-03
+  top 3-loop NDD->ACD->ADC->NDD: flux 1.85e-03
+  top 3-loop NDD->NCD->ADD->NDD: flux 6.40e-04
+=== reward omega=1, delta=0.3, alpha=0.0, beta=1.0 ===
+  pi: NDD 13.8%  NCD 3.8%  ACD 80.7%  ACC 1.2%
+  loop ACD -> ADD -> NDD -> ACD: edge currents -1.16e-04, +4.53e-05, +6.63e-04;  loop flux min = -1.16e-04
+  total |J| = 4.42e-03; loop flux / total |J| = -0.03
+  top 3-loop NDD->ACD->ACC->NDD: flux 6.05e-04
+  top 3-loop NDC->ACD->ACC->NDC: flux 1.53e-04
+  top 3-loop NDC->ADD->ACC->NDC: flux 1.16e-04
+=== reward omega=1, delta=0.3, alpha=0.75, beta=1.0 ===
+  pi: NDD 45.6%  NCD 9.6%  ADD 38.0%  ADC 2.9%  ACD 3.5%
+  loop ACD -> ADD -> NDD -> ACD: edge currents +1.45e-03, +1.58e-03, +2.19e-03;  loop flux min = +1.45e-03
+  total |J| = 1.16e-02; loop flux / total |J| = +0.12
+  top 3-loop NDD->ACD->ADD->NDD: flux 1.45e-03
+  top 3-loop NDD->ACD->ADC->NDD: flux 8.55e-04
+  top 3-loop NDD->NCD->ADD->NDD: flux 3.71e-04
+=== reward omega=1, delta=0.3, alpha=0.0, beta=10.0 ===
+  pi: NDD 9.7%  NCD 1.9%  ACD 87.8%
+  loop ACD -> ADD -> NDD -> ACD: edge currents -9.36e-05, +8.89e-05, +8.15e-04;  loop flux min = -9.36e-05
+  total |J| = 4.75e-03; loop flux / total |J| = -0.02
+  top 3-loop NDD->ACD->ACC->NDD: flux 6.70e-04
+  top 3-loop NDC->ACD->ACC->NDC: flux 1.67e-04
+  top 3-loop NDC->ADD->ACC->NDC: flux 9.36e-05
+=== reward omega=1, delta=0.3, alpha=0.75, beta=10.0 ===
+  pi: NDD 78.2%  NCD 9.3%  ADD 7.0%  ADC 2.3%  ACD 2.8%
+  loop ACD -> ADD -> NDD -> ACD: edge currents +3.94e-03, +5.03e-03, +6.57e-03;  loop flux min = +3.94e-03
+  total |J| = 2.82e-02; loop flux / total |J| = +0.14
+  top 3-loop NDD->ACD->ADD->NDD: flux 3.94e-03
+  top 3-loop NDD->ACD->ADC->NDD: flux 2.00e-03
+  top 3-loop NDD->NCD->ADD->NDD: flux 6.40e-04
